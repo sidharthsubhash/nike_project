@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nike</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      padding: 40px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      width: 300px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 240px;
+      background-color: #e5e5e5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .product-image img {
+      max-width: 90%;
+      max-height: 90%;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .product-details {
+      padding: 20px;
+    }
+
+    .product-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .product-price {
+      color: #ff3c00;
+      font-size: 1.1rem;
+      margin: 8px 0;
+    }
+
+    .product-desc {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 16px;
+    }
+
+    .buy-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #000;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 30px;
+      transition: background 0.3s;
+    }
+
+    .buy-btn:hover {
+      background: #ff3c00;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center; margin-bottom: 40px;">Nike</h1>
+
+  <div class="container">
+    
+    <a href="https://www.nike.com/in/t/air-max-90-shoes-kRsBnD/DM0029-113" target="_self" style="text-decoration: none; color: inherit;">
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/3c3e82a8-a87e-4a04-b677-a7c5746d0414/AIR+MAX+90.png" alt="Nike Air Max" />
+    </div>
+    <div class="product-details">
+      <div class="product-title">Nike Air Max 90</div>
+      <div class="product-price">₹11,999</div>
+      <div class="product-desc">Classic Air Max cushioning with a bold style. Perfect for everyday wear and comfort.</div>
+      <span class="buy-btn">Buy Now</span>
+    </div>
+  </div>
+</a>
+
+
+    
+  <a href="https://www.nike.com/in/t/air-force-1-07-shoes-NMmm1B/DD8959-100" target="_self" style="text-decoration: none; color: inherit;">
+ 
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/e777c881-5b62-4250-92a6-362967f54cca/WMNS+AIR+FORCE+1+%2707.png" alt="Nike Infinity Run" />
+      </div>
+      <div class="product-details">
+        <div class="product-title">Nike InfinityRN 4</div>
+        <div class="product-price">₹13,995</div>
+        <div class="product-desc">Run longer and stronger with Nike ReactX foam. A runner’s dream in style and performance.</div>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+</a>
+
+ <a href="https://www.nike.com/in/t/sb-dunk-low-pro-skate-shoes-hTqg2m/HJ4135-600" target="_self" style="text-decoration: none; color: inherit;">
+ 
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/6f296ee1-4796-4b38-9019-8ea4630458c6/NIKE+SB+DUNK+LOW+PRO.png" alt="Nike SB Low" />
+      </div>
+      <div class="product-details">
+        <div class="product-title">Nike SB Dunk Low Pro</div>
+        <div class="product-price">₹16,999</div>
+        <div class="product-desc"> The Dunk Low pairs iconic color blocking with premium materials and plush padding for game-changing comfort that lasts..</div>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+</a>
+
+<a href="https://www.nike.com/in/t/air-jordan-1-mid-shoes-SQf7DM/DQ8426-010" target="_self" style="text-decoration: none; color: inherit;">
+ 
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.5/h_381,c_limit/7dede8f7-6589-447c-8e2f-63f9a739fb1f/air-jordan-1-mid-shoes-SQf7DM.png" alt="Nike Air Jordan Mid" />
+      </div>
+      <div class="product-details">
+        <div class="product-title">Nike Air Jordan 1 Mid</div>
+        <div class="product-price">₹11,496</div>
+        <div class="product-desc"> Inspired by the original AJ1, this mid-top edition maintains the iconic look ..</div>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+</a>
+
+<a href="https://www.nike.com/in/t/killshot-2-leather-shoes-DqWZ4j/432997-107" target="_self" style="text-decoration: none; color: inherit;">
+ 
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/4e0f6d2a-62c3-47c0-8272-57bde95ca6c8/KILLSHOT+2+LEATHER.png" alt="Nike Killshot 2 Leather" />
+      </div>
+      <div class="product-details">
+        <div class="product-title">Nike Killshot 2 Leather
+</div>
+        <div class="product-price">₹7 995</div>
+        <div class="product-desc"> From soft suedes to smooth leathers with the perfect sheen, ..</div>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+</a>
+
+<a href="https://www.nike.com/launch/t/air-dt-proto-92-white-and-black" target="_self" style="text-decoration: none; color: inherit;">
+ 
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/a6a1c721-c960-4cb9-b512-fbf59e90edaa/AIR+DT+MAX+%2796.png" alt="Nike Air Proto 92" />
+      </div>
+      <div class="product-details">
+        <div class="product-title">Air DT Proto '92</div>
+        <div class="product-price">₹15,000</div>
+        <div class="product-desc"> This mid-cut design sports smooth white leather with University Red and Metallic Gold accents. ..</div>
+        <a href="#" class="buy-btn">Buy Now</a>
+      </div>
+    </div>
+</a>
+
+ 
+</body>
+</html>
